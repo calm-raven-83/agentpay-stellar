@@ -1,0 +1,26 @@
+{
+  "name": "agentpay-stellar",
+  "version": "1.0.0",
+  "description": "Pay-per-call AI agent services on Stellar: HTTP 402 invoices settled and verified on-chain (testnet).",
+  "scripts": {
+    "demo": "node demo.mjs",
+    "start": "node server.mjs",
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "stellar",
+    "x402",
+    "ai-agents",
+    "payments",
+    "http-402"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
